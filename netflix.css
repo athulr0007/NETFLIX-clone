@@ -1,0 +1,172 @@
+body {
+    background-color: rgba(0, 0, 0, 0.048);
+    margin: 0;
+}
+
+.container {
+    position: relative;
+    height: 100vh;
+    background-image: url("./netflix_background.jpg");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden; /* prevents overlay from spilling out */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Overlay layer */
+.container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.692); 
+    z-index: 1; /* overlay above bg image */
+}
+
+
+.heading {
+    position: absolute;
+    top: 20px;
+    left: 190px;
+    z-index: 2; /* above overlay */
+}
+
+.heading img {
+    height: 70px;
+    width: auto;
+    
+}
+.box{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.63);
+    width: 550px;
+    height: 800px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2; /* put above overlay */
+}
+.signin {
+    position: absolute; 
+    top: 10px;
+    left: 80px;
+    font-size: 35px;
+    color: white;
+    z-index: 2;
+}
+.inputbox {
+    padding: 40px;
+    color: antiquewhite;
+    border: none;       
+    outline: none;  
+    padding-bottom: 0px;
+}
+.inputbox input {
+    width: 100%;
+    padding-top: 22px;
+    padding-bottom: 22px;
+    padding-left: 90px;
+    padding-right: 10px;
+    margin: 8px 0;
+    background-color: #33333381;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 14px;
+    position: relative;
+    right: 50px;
+
+}
+
+
+
+.inputbox input::placeholder {
+    color: #aaa;
+}
+
+.in_button {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.primary-btn {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.secondary-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn:hover {
+    background-color: #f40612;
+}
+
+.secondary-btn:hover {
+    background-color: #4a4a4a;
+}
+
+.in_button p {
+    color: #aaa;
+    margin: 12px 0;
+}
+
+.forgot {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+    margin-right: 300px;
+    padding-bottom: 10px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+.column{
+    align-items: center;
+    justify-content: center;
+}
+.rem{
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+}
+.bottom {
+  
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
+.newto{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+#signup{
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.ath{
+    display: flex;
+    flex-direction: column;
+}
